@@ -1,0 +1,11 @@
+{
+  "name": "whole-fly",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "python3 -m http.server 8797 --bind 127.0.0.1 --directory web",
+    "test": "node test/gate.mjs reflexes && node test/gate.mjs shuffled && node test/gate.mjs walking"
+  }
+}

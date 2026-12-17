@@ -1,0 +1,37 @@
+Whole Fly
+Copyright (c) 2026 Lucas Van De Weerd. The code is MIT licensed, see LICENSE.
+
+The files below come from others and keep their own licences.
+
+web/data/brain.bin
+  Neurons, cell types, positions and connections from the male Drosophila central nervous system
+  connectome, MaleCNS v1.0, by the FlyEM team at HHMI Janelia and collaborators.
+  https://male-cns.janelia.org/   CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  Changes: only connections with at least 5 contacts are kept, each cell got one sign from its
+  predicted transmitter, antennal-lobe local neurons are set to inhibitory, and the result is repacked.
+
+tools/lif.c, web/lib/lif.wasm, web/lib/lif.js
+  My own C code for the equations and constants published with philshiu/Drosophila_brain_model
+  (Shiu et al. 2024). Copyright (c) 2023 Philip Shiu and Nico Spiller. MIT, see LICENSES/MIT-shiu.txt.
+  https://github.com/philshiu/Drosophila_brain_model
+
+web/data/body.bin, test/real-walk.json, and the step controller in web/lib/body.js
+  Body model, meshes, recorded steps and a walking recording from flygym (NeuroMechFly v2).
+  Copyright 2023-2026 The NeuroMechFly v2 Authors. Apache License 2.0, see LICENSES/Apache-2.0-flygym.txt.
+  https://github.com/NeLy-EPFL/flygym
+  Recorded grooming from NeuroMechFly, Apache License 2.0. https://github.com/NeLy-EPFL/NeuroMechFly
+  Changes: meshes simplified and repacked, steps retimed to 11 per second, controller rewritten in JavaScript.
+
+web/lib/mujoco/
+  MuJoCo 3.9.0 for WebAssembly, unmodified. Copyright DeepMind Technologies Limited.
+  Apache License 2.0, see web/lib/mujoco/LICENSE. https://github.com/google-deepmind/mujoco
+
+web/lib/three/
+  Three.js r187, minified. MIT, see web/lib/three/LICENSE. https://threejs.org
+
+web/data/alegreya-sans-*.woff2
+  Alegreya Sans by Juan Pablo del Peral (Huerta Tipografica). SIL Open Font License 1.1,
+  see web/data/alegreya-sans-LICENSE.txt.
+
+web/data/kitchen.hdr
+  "Studio Country Hall" by Sergej Majboroda, Poly Haven. CC0. https://polyhaven.com

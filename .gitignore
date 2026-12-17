@@ -1,0 +1,8 @@
+._*
+.DS_Store
+node_modules/
+__pycache__/
+.venv/
+venv/
+*.feather
+*.pkl

@@ -1,0 +1,7 @@
+# Whole Fly
+
+> A web page with one Start button. It simulates a male fruit fly on a kitchen table: 166,700 leaky integrate-and-fire neurons connected as in the MaleCNS v1.0 connectome, driving a MuJoCo physics model of the body. Everything runs in the browser.
+
+- [Page](https://gitguy268.github.io/whole-fly/)
+- [README: what is wiring, what was added, and the tests](https://github.com/Gitguy268/whole-fly#readme)
+- [Source](https://github.com/Gitguy268/whole-fly)

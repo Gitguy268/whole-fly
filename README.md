@@ -8,7 +8,7 @@
 
 His nervous system is the wiring of one real male fly: 166,700 neurons with 6.2 million connections, from the [MaleCNS connectome](https://male-cns.janelia.org/). All of them are simulated on your computer while you watch. His legs are a physics model of a real fly's body, so he stands because his feet push against the table.
 
-Nobody tells him what to do next. Juice on his mouth makes taste cells fire, the signal runs through the wiring, and the neuron that pushes out the proboscis fires or it doesn't. The panel on the right shows every cell that fires, at the place where it sits in the fly.
+Nobody tells him what to do next. Juice on his mouth makes taste cells fire, the signal runs through the wiring, and the neuron that pushes out the proboscis fires or it doesn't. The panel on the right lights up the cells that fire, at the place where they sit in the fly. It draws the 139,662 cells with a known cell body position. Almost all sensory cells are missing from that picture, because their cell bodies lie outside the scanned tissue.
 
 Nothing is uploaded and no server does any of the work. The page is about 26 MB.
 
